@@ -21,7 +21,7 @@
                 "open_issues": 17,
                 "owner": "RetroReversing",
                 "repo": "retroReversing",
-                "stars": 737,
+                "stars": 736,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:29:05.115Z"
@@ -204,7 +204,7 @@
                 "open_issues": 0,
                 "owner": "MuxaJlbl4",
                 "repo": "Awesome-PlayStation-Vita",
-                "stars": 1884,
+                "stars": 1885,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -292,11 +292,11 @@
                 "id": 234738359,
                 "language": "Markdown",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-25T11:24:26Z",
-                "open_issues": 139,
+                "last_commit": "2026-11-29T12:28:45Z",
+                "open_issues": 138,
                 "owner": "gbdev",
                 "repo": "pandocs",
-                "stars": 810,
+                "stars": 811,
                 "topics": [
                   "boy",
                   "cheatsheet",
@@ -325,7 +325,7 @@
                 "id": 99400117,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-28T03:02:12Z",
+                "last_commit": "2026-11-29T07:16:05Z",
                 "open_issues": 101,
                 "owner": "GerbilSoft",
                 "repo": "rom-properties",
@@ -455,7 +455,7 @@
                 "id": 230430812,
                 "language": "Verilog",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-26T11:36:20Z",
+                "last_commit": "2026-11-28T21:39:24Z",
                 "open_issues": 23,
                 "owner": "furrtek",
                 "repo": "SiliconRE",
@@ -812,10 +812,10 @@
                     "language": null,
                     "license": "Unlicense",
                     "last_commit": "2024-06-20T17:20:19Z",
-                    "open_issues": 11,
+                    "open_issues": 12,
                     "owner": "dsasmblr",
                     "repo": "game-hacking",
-                    "stars": 5660,
+                    "stars": 5661,
                     "topics": [
                       "cheat-engine",
                       "game-hacking",
@@ -887,10 +887,10 @@
             "language": "Markdown",
             "license": "MIT",
             "last_commit": "2026-11-28T02:45:02Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17890,
+            "stars": 17899,
             "topics": [
               "art",
               "awesome",
@@ -945,8 +945,8 @@
             "id": 151342385,
             "language": null,
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-26T17:52:43Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-28T23:30:54Z",
+            "open_issues": 6,
             "owner": "leomaurodesenv",
             "repo": "game-datasets",
             "stars": 1147,
@@ -980,7 +980,7 @@
             "open_issues": 10,
             "owner": "Sebastrion",
             "repo": "awesome-unofficial-pc-ports",
-            "stars": 1036,
+            "stars": 1038,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1015,7 +1015,7 @@
             "open_issues": 0,
             "owner": "SamidyFR",
             "repo": "Game-Decompilations",
-            "stars": 885,
+            "stars": 888,
             "topics": [
               "awesome-list",
               "decompilations",
@@ -1045,7 +1045,7 @@
             "open_issues": 6,
             "owner": "CharlotteCross1998",
             "repo": "awesome-game-decompilations",
-            "stars": 869,
+            "stars": 873,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1145,7 +1145,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:19:43.237Z",
+    "last_updated": "2026-11-29T14:23:08.317Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of docs/tools/resources for reverse engineering and working with video game file formats.",
